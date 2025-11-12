@@ -1,0 +1,19 @@
+{
+  "name": "system2030-blackgold-backend",
+  "version": "1.0.1",
+  "description": "Backend System 2030 AI BlackGold Edition - Node 20.x Ready",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "pdfkit": "^0.15.0",
+    "pg": "^8.11.3"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
